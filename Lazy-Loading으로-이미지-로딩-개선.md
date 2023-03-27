@@ -2,11 +2,9 @@
 - 목록
 
 ## ⚡ 대표적인 방법
-- Lazy Loading
-- Preloading (loadable)
+### Lazy Loading
+### Preloading (loadable)
 
-
----
 
 ## ⚡ 성능을 개선해보자
 ![성능 개선 전](https://user-images.githubusercontent.com/79848632/227898345-bf8aef04-0a46-45a1-bc09-f0c5776c77b9.png)
