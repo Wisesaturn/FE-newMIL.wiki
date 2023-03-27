@@ -1,1 +1,1 @@
-Welcome to the FE-newMIL wiki!
+프로젝트 이후에 리팩토링을 진행한 내용을 문서화하였습니다.
